@@ -4,6 +4,8 @@
 
 一个面向 Windows 的可移植离线语音输入工具，定位偏向 AI research、coding 和高频文本输入。
 
+![MasterType 演示截图](assets/demo.png)
+
 ## 项目说明
 
 MasterType V5 采用客户端/服务端分离架构，目标是：
@@ -12,6 +14,23 @@ MasterType V5 采用客户端/服务端分离架构，目标是：
 - 可在另一台 Windows 电脑上便携部署
 - 优先使用 `Qwen-ASR`，显存占用过高时自动回退到 `Fun-ASR-Nano CPU`
 - 支持热词、正则替换、剪贴板恢复等高度自定义能力
+
+## 快速开始
+
+1. 从 GitHub Releases 下载最新的打包版本。
+2. 在 Windows 机器上解压到任意目录。
+3. 将所需语音模型放入 `models/`。
+4. 运行 `start_server.exe`。
+5. 运行 `start_client.exe`。
+6. 按 `Scroll Lock` 开始和结束录音。
+
+## Release 下载说明
+
+这个仓库对外公开源码，但面向最终用户的入口仍然是打包好的 Windows release。
+
+- 建议从 Releases 页面下载最新打包版本
+- 仓库和 release zip 默认都不包含模型文件
+- 公开分发时请保留 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
 ## Release 特点
 
@@ -87,11 +106,11 @@ MasterType V5 采用客户端/服务端分离架构，目标是：
 
 如果你继续公开分发或 fork 这个仓库，请保留该 notice 文件，并保留对其中列出上游项目的归属说明。
 
-## 建议补充
+## 公开仓库说明
 
-如果你准备把它做成一个更完整的公开仓库，建议后续再补：
+这个项目更偏向实用型、可改造的便携包，而不是完整安装器。
 
-- 截图
-- 演示 GIF
-- GitHub Release 附件 zip
-- 版本更新记录
+- 仓库中保留了便携运行所需的 Windows runtime
+- 部分较大的运行时文件已通过 Git LFS 管理
+- 语音模型文件刻意不随仓库分发
+- 公开 fork 或二次分发时请保留上游归属与 notice 文件

@@ -4,6 +4,8 @@
 
 Portable offline voice typing for Windows, designed for AI research, coding, and fast text capture.
 
+![MasterType demo](assets/demo.png)
+
 ## Overview
 
 MasterType V5 is a client/server offline speech input tool for Windows.
@@ -14,6 +16,23 @@ Key goals:
 - portable deployment on another Windows PC
 - mixed recognition path with `Qwen-ASR` preferred and `Fun-ASR-Nano CPU` fallback
 - customizable hotwords, regex rules, and clipboard behavior
+
+## Quick Start
+
+1. Download the latest packaged release from GitHub Releases.
+2. Extract it anywhere on a Windows machine.
+3. Put the required speech models into `models/`.
+4. Run `start_server.exe`.
+5. Run `start_client.exe`.
+6. Press `Scroll Lock` to start and stop recording.
+
+## Release Download
+
+This repository is source-visible, but the intended end-user entry point is the packaged Windows release.
+
+- Download the latest packaged build from the Releases page
+- Model files are not included in the repository or release zip
+- Keep [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) when redistributing the package
 
 ## Release Notes
 
@@ -89,13 +108,11 @@ Review [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before public redistribu
 
 If you redistribute or fork this repository publicly, keep that notice file with the package and preserve attribution to the upstream projects listed there.
 
-## Support
+## Public Repository Notes
 
 This package is intended to be practical and hackable rather than fully installer-driven.
 
-If you want a cleaner public repository, add:
-
-- screenshots
-- a short demo GIF
-- packaged release zip assets
-- a changelog for future versions
+- The repository contains the portable Windows runtime for convenience
+- Large bundled runtime files are tracked with Git LFS where needed
+- Speech model files are intentionally excluded
+- Public forks should preserve upstream attribution and notice files
