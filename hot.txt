@@ -1,0 +1,182 @@
+# 客户端热词文件
+# 具备强制性，相似度高于阈值的一定会被替换
+# 每行一个热词，井号开头的行为注释，会被忽略
+# 使用音素 RAG 匹配，支持中英文混合
+
+# ==================== 中文热词 ====================
+大语言模型
+检索增强生成
+语音识别
+文本转语音
+
+# ==================== 英文热词 ====================
+Claude
+ChatGPT
+Cheatsheet
+LLM
+Codex
+Gemini
+LaTeX
+NeurIPS
+ICLR
+ICML
+CVPR
+ECCV
+AAAI
+ACL
+EMNLP
+terminal
+Terminal
+VS Code
+VSCode
+Visual Studio Code
+WSL
+Ubuntu
+Python
+API
+CLI
+JSON
+YAML
+Markdown
+XML
+Docker
+Kubernetes
+Git
+GitHub
+merge request
+pull request
+benchmark
+baseline
+ablation
+tokenizer
+embedding
+inference
+fine-tuning
+prompt engineering
+OpenAI
+Anthropic
+DeepSeek
+Qwen
+Qwen2
+Qwen3
+Llama
+Mistral
+Whisper
+vLLM
+Ollama
+Hugging Face
+Transformers
+agent
+workflow
+RAG
+vector database
+retrieval
+multimodal
+speech to text
+text to speech
+latency
+token
+context window
+hallucination
+
+# ==================== AI Research / Web Coding ====================
+arXiv
+PyTorch
+JAX
+NumPy
+Pandas
+Matplotlib
+Seaborn
+PyPI
+conda
+CUDA
+cuDNN
+TensorRT
+ONNX
+GGUF
+Triton
+ROCm
+bfloat16
+float16
+FP16
+FP8
+int8
+LoRA
+QLoRA
+PEFT
+SFT
+RLHF
+DPO
+GRPO
+reward model
+preference model
+distillation
+teacher forcing
+chain-of-thought
+tool calling
+function calling
+speculative decoding
+KV cache
+prompt cache
+prefix cache
+RoPE
+RMSNorm
+layer norm
+Mixture of Experts
+MoE
+Transformer
+attention
+cross attention
+self attention
+tokenization
+tokenizer
+embedding model
+reranker
+vector store
+retriever
+agentic
+benchmarking
+evaluation harness
+MMLU
+GPQA
+GSM8K
+MATH
+HumanEval
+MBPP
+SWE-bench
+LiveCodeBench
+AIME
+MMMU
+CLIP
+ViT
+Diffusion
+UNet
+OCR
+ASR
+TTS
+WebSocket
+FastAPI
+Flask
+Django
+Next.js
+React
+TypeScript
+JavaScript
+Node.js
+npm
+pnpm
+yarn
+Tailwind CSS
+PostgreSQL
+SQLite
+Redis
+Elasticsearch
+Milvus
+FAISS
+OpenRouter
+Anthropic API
+OpenAI API
+Weights & Biases
+wandb
+Hugging Face Hub
+HF Hub

@@ -1,0 +1,230 @@
+# 服务端热词文件，相关热词会用作 Fun-ASR-Nano 的 LLM Decoder 的上下文
+# 只具备建议性，是否替换，由 LLM Decoder 根据语境决定
+# 目前只有 Fun-ASR-Nano 模型会使用
+# 每行一个热词，井号开头的行为注释，会被忽略
+# 使用音素 RAG 匹配，支持中英文混合
+
+# ==================== 中文热词 ====================
+热词
+音素
+语音识别
+大语言模型
+提示词工程
+检索增强生成
+向量数据库
+上下文窗口
+
+# ==================== 英文热词 ====================
+# 杂项
+IP
+IO
+PC
+KB
+MB
+GB
+TB
+PB
+PDF
+DPI
+
+#AI
+Sonnet
+Opus
+int4
+int8
+fp16
+fp32
+Antigravity
+OpenAI
+Anthropic
+DeepSeek
+Qwen
+Llama
+Mistral
+Whisper
+RAG
+LoRA
+QLoRA
+RLHF
+DPO
+GRPO
+MoE
+KV cache
+RoPE
+PyTorch
+JAX
+CUDA
+TensorRT
+ONNX
+GGUF
+arXiv
+NeurIPS
+ICLR
+ICML
+CVPR
+ECCV
+AAAI
+ACL
+EMNLP
+
+
+#IDE
+VS Code
+
+#阿里
+Alibaba
+Paraformer
+SenseVoice
+CosyVoice
+Fun-ASR
+Fun-ASR-nano
+ModelScope
+
+
+
+# 常用开发
+GitHub
+Claude
+Claude Code
+ChatGPT
+Codex
+VS Code
+Terminal
+Windows Terminal
+Python
+JSON
+YAML
+Markdown
+Docker
+WebSocket
+FastAPI
+React
+TypeScript
+GPT
+GUI
+GPU
+
+# H
+HD
+
+# I
+IBM
+Illustrator
+IMF
+InDesign
+Instagram
+Intel
+
+# J
+Java
+JavaScript
+
+# K
+Kotlin
+KPI
+
+# L
+Lightroom
+LinkedIn
+Linux
+Logic Pro
+Lua
+LLM
+
+# M
+Maya
+Microsoft
+Markdown
+
+# N
+NASA
+Netflix
+Notepad
+Notion
+NSA
+NVIDIA
+
+# O
+OBS
+OCR
+OneNote
+OpenAI
+Oracle
+Outlook
+
+# P
+Photoshop
+PHP
+Pinterest
+PowerPoint
+PowerShell
+PPT
+Premiere Pro
+Pro Tools
+Python
+
+# Q
+QQ
+
+# R
+RAM
+RAW
+Reddit
+RGB
+Ruby
+Rust
+
+# S
+Sketch
+Skype
+Slack
+Snapchat
+SolidWorks
+SSD
+Steam
+
+# T
+Teams
+Telegram
+Tencent
+TikTok
+Trello
+TV
+Twitter
+TypeScript
+
+# U
+Uber
+UEFI
+UI
+UNESCO
+UNICEF
+
+# V
+VIP
+VPN
+VR
+VRChat
+
+# W
+WeChat
+WhatsApp
+WHO
+WiFi
+Windows
+WinRAR
+Wix
+Word
+WordPress
+WTO
+
+# X
+Xbox
+XD
+
+# Y
+YouTube
+
+# Z
+Zoom
+

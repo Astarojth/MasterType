@@ -1,0 +1,97 @@
+# MasterType V5
+
+[English](README.md)
+
+一个面向 Windows 的可移植离线语音输入工具，定位偏向 AI research、coding 和高频文本输入。
+
+## 项目说明
+
+MasterType V5 采用客户端/服务端分离架构，目标是：
+
+- 本地低延迟听写
+- 可在另一台 Windows 电脑上便携部署
+- 优先使用 `Qwen-ASR`，显存占用过高时自动回退到 `Fun-ASR-Nano CPU`
+- 支持热词、正则替换、剪贴板恢复等高度自定义能力
+
+## Release 特点
+
+这个 release 目录：
+
+- 保留了便携式运行所需的运行时和启动脚本
+- 不包含任何语音模型文件
+- 保留了一套偏 AI research / coding 的通用热词
+- 去除了明显的个人信息、打赏内容和强个人化词库
+
+## 模型下载
+
+本 release 不附带模型，请自行下载。
+
+你可以选两种方式：
+
+1. 直接下载本项目当前兼容的现成模型包：
+   `https://github.com/HaujetZhao/CapsWriter-Offline/releases/tag/models`
+2. 查看模型官方项目，自行准备或转换所需模型文件：
+   `https://github.com/alibaba-damo-academy/FunASR`
+   `https://github.com/QwenLM/Qwen3-ASR`
+
+下载后请放入本地 `models/` 目录。目录说明见 [models/README.txt](models/README.txt)。
+
+## 主要功能
+
+- 单击 `Scroll Lock` 开始录音，再单击一次结束
+- 支持剪贴板粘贴模式和直接打字模式
+- 支持托盘启动和静默开机启动
+- 默认带 AI research 导向的热词和纠错规则
+- LLM 角色文件保留为示例，默认不含任何 API Key
+- 支持音视频文件转录为字幕、文本和 JSON
+
+## 在另一台 Windows 上部署
+
+推荐步骤：
+
+1. 如果目标电脑缺少依赖，先安装微软 VC++ 运行库。
+2. 解压 release 包到任意目录。
+3. 单独下载模型文件并放入 `models/`。
+4. 运行 `start_server.exe`。
+5. 运行 `start_client.exe`。
+6. 如有需要，运行 `install_startup.vbs` 添加开机启动。
+
+## 你最可能会改的文件
+
+- `config_client.py`：快捷键、粘贴模式、剪贴板恢复
+- `config_server.py`：模型优先级和 fallback 阈值
+- `hot.txt`：强制替换热词
+- `hot-rule.txt`：正则替换规则
+- `hot-server.txt`：Fun-ASR 语境热词
+
+## LLM 角色说明
+
+`LLM/` 目录只是示例配置：
+
+- 默认 API Key 为空
+- 不启用也可以正常使用
+- 如果要启用，请先检查每个角色文件里的 provider、model 和 prompt
+
+## 第三方与许可证
+
+这个 release 依赖了多套上游项目与打包运行时。
+
+特别感谢下面这些上游项目，它们让这个便携版离线语音输入工具成为可能：
+
+- `CapsWriter-Offline`：提供了整体离线语音输入工作流、代码组织思路和模型打包约定
+- `FunASR`：提供了 fallback ASR 路径及相关运行时集成基础
+- `Sherpa-ONNX`：提供了打包环境中使用到的离线语音运行时组件
+- `Qwen3-ASR`：提供了优先识别路径及相关集成基础
+
+公开发布前，请先阅读 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+如果你继续公开分发或 fork 这个仓库，请保留该 notice 文件，并保留对其中列出上游项目的归属说明。
+
+## 建议补充
+
+如果你准备把它做成一个更完整的公开仓库，建议后续再补：
+
+- 截图
+- 演示 GIF
+- GitHub Release 附件 zip
+- 版本更新记录

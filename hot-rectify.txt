@@ -1,0 +1,17 @@
+# 纠错历史文件
+# 格式：用 --- 分隔的多行内容
+# 每一段第一行是原始文本，第二行是修正文本，空行会被忽略
+#
+# 例如：
+# 原句子
+# 修正句子
+---
+cloud code
+Claude Code
+---
+open a i
+OpenAI
+---
+hugging face
+Hugging Face
+---

@@ -1,0 +1,15 @@
+models/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+*.wav
+*.mp3
+*.srt
+*.json
+*.txt~
+20*/
