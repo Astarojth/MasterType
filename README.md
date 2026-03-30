@@ -2,20 +2,21 @@
 
 [简体中文](README.zh-CN.md)
 
-Portable offline voice typing for Windows, designed for AI research, coding, and fast text capture.
+Portable offline voice typing for Windows, built for coding, research, and fast text capture.
+
+[Download Latest Release](https://github.com/Astarojth/MasterType/releases/latest) | [View Third-Party Notices](THIRD_PARTY_NOTICES.md) | [中文说明](README.zh-CN.md)
 
 ![MasterType demo](assets/demo.png)
 
-## Overview
+Turn a Windows machine into a portable offline dictation workstation with a bundled runtime, configurable hotwords, and a practical client/server workflow.
 
-MasterType V5 is a client/server offline speech input tool for Windows.
+## Why MasterType
 
-Key goals:
-
-- low-latency local dictation
-- portable deployment on another Windows PC
-- mixed recognition path with `Qwen-ASR` preferred and `Fun-ASR-Nano CPU` fallback
-- customizable hotwords, regex rules, and clipboard behavior
+- Offline by default: no cloud speech pipeline required for the core workflow
+- Portable release: unzip, add models, launch, and use on another Windows PC
+- Dual ASR path: `Qwen-ASR` preferred, `Fun-ASR-Nano CPU` as fallback
+- Fast text workflow: dictation, clipboard paste, direct typing, and cleanup rules
+- Hackable package: hotwords, regex replacement, shortcuts, and LLM roles stay editable
 
 ## Quick Start
 
@@ -26,11 +27,21 @@ Key goals:
 5. Run `start_client.exe`.
 6. Press `Scroll Lock` to start and stop recording.
 
+## Product Snapshot
+
+| Area | What you get |
+| --- | --- |
+| Runtime | Portable Windows package with bundled dependencies |
+| Input flow | `Scroll Lock` record toggle, clipboard paste mode, and direct typing |
+| Recognition | `Qwen-ASR` first, `Fun-ASR-Nano CPU` fallback |
+| Customization | Hotwords, regex replacement, startup scripts, and role templates |
+| Output | Plain text, subtitles, JSON, and post-processing rules |
+
 ## Release Download
 
-This repository is source-visible, but the intended end-user entry point is the packaged Windows release.
+This repository is source-visible, but the main end-user entry point is the packaged Windows release.
 
-- Download the latest packaged build from the Releases page
+- Download the latest packaged build from the [Releases page](https://github.com/Astarojth/MasterType/releases/latest)
 - Model files are not included in the repository or release zip
 - Keep [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) when redistributing the package
 
@@ -59,12 +70,12 @@ After downloading, place the files under the local `models/` directory. See [mod
 
 ## Features
 
-- click `Scroll Lock` once to start recording, click again to finish
-- clipboard paste mode and direct typing mode
-- portable tray startup and silent startup scripts
+- Click `Scroll Lock` once to start recording, click again to finish
+- Clipboard paste mode and direct typing mode
+- Portable tray startup and silent startup scripts
 - AI-research-oriented default hotwords and correction rules
-- optional LLM roles with blank API keys by default
-- file transcription support for subtitles, text, and JSON
+- Optional LLM roles with blank API keys by default
+- File transcription support for subtitles, text, and JSON
 
 ## Portable Deployment
 
@@ -84,6 +95,12 @@ Recommended steps on another Windows PC:
 - `hot.txt`: strong replacement hotwords
 - `hot-rule.txt`: regex replacements
 - `hot-server.txt`: soft context hotwords for Fun-ASR
+
+## Who This Is For
+
+- Users who want an offline Windows dictation tool without a full installer workflow
+- Developers who want to tweak hotwords, text cleanup, and startup behavior
+- Researchers who want a practical local speech-to-text package they can move between machines
 
 ## LLM Roles
 

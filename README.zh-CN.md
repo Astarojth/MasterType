@@ -2,18 +2,21 @@
 
 [English](README.md)
 
-一个面向 Windows 的可移植离线语音输入工具，定位偏向 AI research、coding 和高频文本输入。
+一个面向 Windows 的可移植离线语音输入工具，适合 coding、research 和高频文本输入。
+
+[下载最新 Release](https://github.com/Astarojth/MasterType/releases/latest) | [查看第三方说明](THIRD_PARTY_NOTICES.md) | [English](README.md)
 
 ![MasterType 演示截图](assets/demo.png)
 
-## 项目说明
+把一台 Windows 机器快速变成可携带的离线语音输入工作站，内置运行时、可调热词，以及实用的客户端/服务端工作流。
 
-MasterType V5 采用客户端/服务端分离架构，目标是：
+## 为什么用 MasterType
 
-- 本地低延迟听写
-- 可在另一台 Windows 电脑上便携部署
-- 优先使用 `Qwen-ASR`，显存占用过高时自动回退到 `Fun-ASR-Nano CPU`
-- 支持热词、正则替换、剪贴板恢复等高度自定义能力
+- 默认离线：核心语音输入流程不依赖云端识别
+- 便携部署：解压、放模型、启动即可在另一台 Windows 上使用
+- 双识别路径：优先 `Qwen-ASR`，必要时回退 `Fun-ASR-Nano CPU`
+- 文本工作流实用：支持听写、剪贴板粘贴、直接打字和规则清洗
+- 可改造：热词、正则替换、快捷键和 LLM 角色都可继续编辑
 
 ## 快速开始
 
@@ -24,11 +27,21 @@ MasterType V5 采用客户端/服务端分离架构，目标是：
 5. 运行 `start_client.exe`。
 6. 按 `Scroll Lock` 开始和结束录音。
 
+## 产品速览
+
+| 模块 | 说明 |
+| --- | --- |
+| Runtime | 带依赖的便携 Windows 包 |
+| 输入方式 | `Scroll Lock` 录音切换、剪贴板粘贴、直接打字 |
+| 识别策略 | 优先 `Qwen-ASR`，回退 `Fun-ASR-Nano CPU` |
+| 可定制项 | 热词、正则替换、启动脚本、角色模板 |
+| 输出结果 | 纯文本、字幕、JSON 与后处理规则 |
+
 ## Release 下载说明
 
-这个仓库对外公开源码，但面向最终用户的入口仍然是打包好的 Windows release。
+这个仓库对外公开源码，但面向最终用户的主入口仍然是打包好的 Windows release。
 
-- 建议从 Releases 页面下载最新打包版本
+- 建议从 [Releases 页面](https://github.com/Astarojth/MasterType/releases/latest) 下载最新打包版本
 - 仓库和 release zip 默认都不包含模型文件
 - 公开分发时请保留 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
@@ -82,6 +95,12 @@ MasterType V5 采用客户端/服务端分离架构，目标是：
 - `hot.txt`：强制替换热词
 - `hot-rule.txt`：正则替换规则
 - `hot-server.txt`：Fun-ASR 语境热词
+
+## 适合谁
+
+- 想在 Windows 上用离线语音输入，但不想折腾完整安装器的用户
+- 想继续修改热词、清洗规则和启动行为的开发者
+- 想把本地 speech-to-text 工具在多台机器间携带使用的研究者
 
 ## LLM 角色说明
 
