@@ -6,7 +6,7 @@
 
 [下载最新 Release](https://github.com/Astarojth/MasterType/releases/latest) | [查看第三方说明](THIRD_PARTY_NOTICES.md) | [English](README.md)
 
-![MasterType 演示截图](assets/demo.png)
+![MasterType 封面图](assets/cover.png)
 
 把一台 Windows 机器快速变成可携带的离线语音输入工作站，内置运行时、可调热词，以及实用的客户端/服务端工作流。
 

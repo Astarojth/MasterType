@@ -6,7 +6,7 @@ Portable offline voice typing for Windows, built for coding, research, and fast 
 
 [Download Latest Release](https://github.com/Astarojth/MasterType/releases/latest) | [View Third-Party Notices](THIRD_PARTY_NOTICES.md) | [中文说明](README.zh-CN.md)
 
-![MasterType demo](assets/demo.png)
+![MasterType cover](assets/cover.png)
 
 Turn a Windows machine into a portable offline dictation workstation with a bundled runtime, configurable hotwords, and a practical client/server workflow.
 
